@@ -5,11 +5,22 @@
 
 <p align="center">Privacy-first open source software. Apps, browser extensions and tools built in the open, free to use and free to inspect.</p>
 
+<p align="center">
+  <a href="https://github.com/stillware/ImgFetch/releases/latest"><img src="https://img.shields.io/github/v/release/stillware/ImgFetch" alt="Latest ImgFetch release"></a>
+  <a href="https://github.com/stillware/ImgFetch/blob/main/LICENSE"><img src="https://img.shields.io/github/license/stillware/ImgFetch" alt="License: GPL-3.0"></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea"><img src="https://img.shields.io/badge/Microsoft%20Edge-Get%20it-0078D7" alt="Get ImgFetch on Microsoft Edge"></a>
+</p>
+
 ## Projects
 
-| Project | What it is | Get it |
-| --- | --- | --- |
-| [ImgFetch](https://github.com/stillware/ImgFetch) | Free image downloader and screenshot extension for Chrome and Edge. Saves images at their best real quality and never upscales. Bulk download as a ZIP, convert formats, and take full page screenshots. No accounts, no tracking. | [Landing page](https://stillware.github.io/ImgFetch/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea) · [GitHub Releases](https://github.com/stillware/ImgFetch/releases/latest) |
+### ImgFetch
+
+Free image downloader and screenshot extension for Chrome and Edge. Saves images at their best real quality and never upscales. Bulk download as a ZIP, convert formats, and take full page screenshots. No accounts, no tracking.
+
+- **Landing page**: [ImgFetch landing page](https://stillware.github.io/ImgFetch/)
+- **Edge Add-ons**: [ImgFetch on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea)
+- **Releases**: [Latest ImgFetch release](https://github.com/stillware/ImgFetch/releases/latest)
+- **Source code**: [ImgFetch source code on GitHub](https://github.com/stillware/ImgFetch)
 
 Version 1.2.0 is out now. We will add more projects here as we release them.
 
@@ -26,3 +37,5 @@ We publish our projects from this organization and from the store listings linke
 ## Contributing and support
 
 Open an issue in the repository of the project you are using. Each repository has a `CONTRIBUTING.md` and a `SECURITY.md` (use private vulnerability reporting for security problems).
+
+<p align="center">Stillware is maintained by <a href="https://github.com/umr-x">Muhammad Umar</a>.</p>
