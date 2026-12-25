@@ -1,58 +1,56 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="header-light.svg">
-  <img src="header-light.svg" alt="Stillware. Calm software for everyday work." width="100%">
-</picture>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/stillware/.github/main/profile/stillware-logo-500.png" width="96" height="96" alt="Stillware logo">
+</p>
+<h1 align="center">Stillware</h1>
 
-[Projects](#01--projects) · [What Stillware doesn't do](#02--what-stillware-doesnt-do) · [Principles](#03--principles) · [Support](#04--support-and-official-sources)
+<p align="center">Privacy-first open source software, built and maintained by one person. Useful tools should not need an account, a tracker, or a paid tier to do a simple job well.</p>
 
-Stillware is a one-person open-source organization. It exists for one reason: useful software should not need an account, a tracker, or a paid tier to do a simple job well. Every project here is free to use, free to inspect, and plain about what it handles.
+<p align="center">
+  <a href="https://github.com/stillware/ImgFetch/releases/latest"><img src="https://img.shields.io/github/v/release/stillware/ImgFetch" alt="Latest ImgFetch release"></a>
+  <a href="https://github.com/stillware/ImgFetch/blob/main/LICENSE"><img src="https://img.shields.io/github/license/stillware/ImgFetch" alt="License: GPL-3.0"></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea"><img src="https://img.shields.io/badge/Microsoft%20Edge-Get%20it-0078D7" alt="Get ImgFetch on Microsoft Edge"></a>
+</p>
 
 ---
 
-## 01 — Projects
+## Projects
 
 ### ImgFetch
 
-A free image downloader and screenshot extension for Chrome and Edge. It saves images at the best quality that actually exists and never upscales, scans a page for images to download one by one or as a ZIP, captures screenshots with a built-in editor, and converts formats while saving. Downloads, conversions and captures happen locally on the user's device, in 21 locales covering 19 languages, including right-to-left Arabic.
+Free image downloader and screenshot extension for Chrome and Edge. Saves images at their best real quality and never upscales. Bulk download as a ZIP, convert formats, and take full page screenshots. No accounts, no tracking.
 
-| | |
-|:--|:--|
-| **Status** | Published on Microsoft Edge Add-ons and GitHub Releases. Chrome installs from the GitHub release package for now. |
-| **License** | Free and open source, GPL-3.0, no paid tier |
-| **Links** | [Landing page](https://stillware.github.io/ImgFetch/) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea) · [Releases](https://github.com/stillware/ImgFetch/releases) · [Source code](https://github.com/stillware/ImgFetch) |
+- **Best real quality**: finds the real sources behind a page image and saves the best one that actually loads.
+- **Local by design**: downloads, conversions and captures happen on your device.
+- **21 locales**: interface covering 19 languages, including right-to-left Arabic.
+- **Free and open source**: GPL-3.0, no paid tier.
+
+- **Landing page**: [ImgFetch landing page](https://stillware.github.io/ImgFetch/)
+- **Edge Add-ons**: [ImgFetch on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea)
+- **Releases**: [Latest ImgFetch release](https://github.com/stillware/ImgFetch/releases/latest)
+- **Source code**: [ImgFetch source code on GitHub](https://github.com/stillware/ImgFetch)
+
+ImgFetch is live on Microsoft Edge Add-ons and GitHub Releases. Chrome installs from the GitHub release package for now.
 
 If ImgFetch saves you time, starring its repository helps other people find it.
 
 ---
 
-## 02 — What Stillware doesn't do
+## Principles
 
-- **No accounts.** A simple job should not require signing up for anything.
-- **No tracking.** Projects do not watch the people who use them.
-- **No paid tier.** The useful version is the free version, whole.
-- **No remote code.** What runs on your device is what is in the repository, open to inspection.
-
----
-
-## 03 — Principles
-
-**Local first.** Where a job can be done on the user's device, it is done there, and the data stays there.
-
-**Permissions with a reason.** A permission is requested only when a feature needs it, and the reason is stated plainly.
-
-**Honest limits.** Each project states what it does and what it does not do. No feature is promised before it exists.
-
-**Documentation as part of the product.** Guides, permissions and privacy notes are maintained with the code, not after it.
+- **As little data as possible**: a project collects only what it truly needs, and says plainly what it handles. Most Stillware tools collect nothing at all.
+- **Open by default**: the code is public under a free software license, so anyone can read it, check it, and build on it.
+- **Honest about limits**: each project states what it does and what it does not do. No hidden tracking, no remote code, no quiet changes.
 
 ---
 
-## 04 — Support and official sources
+## Official sources
 
-For help or a bug report, open an issue in the repository of the project you are using. For a security problem, use private vulnerability reporting in that repository instead of a public issue, and do not include private images or personal information in public reports.
+Stillware projects are published from this organization and from the store listings linked in each repository. A copy that uses a Stillware or project name from anywhere else is not official. See the trademark note in each repository.
 
-Stillware projects are published from this organization and from the store listings linked in each repository. A copy that uses a Stillware or project name from anywhere else is not official.
+## Contributing and support
+
+Open an issue in the repository of the project you are using. Each repository has a `CONTRIBUTING.md` and a `SECURITY.md`. For security problems, use private vulnerability reporting instead of a public issue.
 
 ---
 
-Stillware is maintained by [Muhammad Umar](https://github.com/umr-x).
+<p align="center">Stillware is maintained by <a href="https://github.com/umr-x">Muhammad Umar</a>.</p>
