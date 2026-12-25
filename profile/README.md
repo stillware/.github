@@ -17,12 +17,19 @@
 
 Free image downloader and screenshot extension for Chrome and Edge. Saves images at their best real quality and never upscales. Bulk download as a ZIP, convert formats, and take full page screenshots. No accounts, no tracking.
 
+- **Best real quality**: finds the real sources behind a page image and saves the best one that actually loads.
+- **Local by design**: downloads, conversions and captures happen on your device.
+- **21 locales**: interface covering 19 languages, including right-to-left Arabic.
+- **Free and open source**: GPL-3.0, no paid tier.
+
 - **Landing page**: [ImgFetch landing page](https://stillware.github.io/ImgFetch/)
 - **Edge Add-ons**: [ImgFetch on Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea)
 - **Releases**: [Latest ImgFetch release](https://github.com/stillware/ImgFetch/releases/latest)
 - **Source code**: [ImgFetch source code on GitHub](https://github.com/stillware/ImgFetch)
 
-Version 1.2.0 is out now. We will add more projects here as we release them.
+ImgFetch is live on Microsoft Edge Add-ons and GitHub Releases; Chrome installs from the GitHub release package for now. We will add more projects here as we release them.
+
+If ImgFetch saves you time, starring its repository helps other people find it.
 
 ## Principles
 
