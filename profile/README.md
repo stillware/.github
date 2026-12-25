@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="banner.png" alt="Stillware, privacy-first open source" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+    <img src="banner-light.svg" alt="Stillware, privacy-first open source" width="100%">
+  </picture>
 </p>
 
 <p align="center">Privacy-first open source software, built and maintained by one person. Useful tools should not need an account, a tracker, or a paid tier to do a simple job well.</p>
