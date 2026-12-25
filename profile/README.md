@@ -1,13 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/stillware/.github/main/profile/stillware-logo-500.png" width="96" height="96" alt="Stillware logo">
+  <img src="banner.png" alt="Stillware, privacy-first open source" width="100%">
 </p>
-<h1 align="center">Stillware</h1>
 
 <p align="center">Privacy-first open source software, built and maintained by one person. Useful tools should not need an account, a tracker, or a paid tier to do a simple job well.</p>
 
 <p align="center">
   <a href="https://github.com/stillware/ImgFetch/releases/latest"><img src="https://img.shields.io/github/v/release/stillware/ImgFetch" alt="Latest ImgFetch release"></a>
-  <a href="https://github.com/stillware/ImgFetch/blob/main/LICENSE"><img src="https://img.shields.io/github/license/stillware/ImgFetch" alt="License: GPL-3.0"></a>
   <a href="https://microsoftedge.microsoft.com/addons/detail/obblfdlgliblmpngaidjianbkahcplea"><img src="https://img.shields.io/badge/Microsoft%20Edge-Get%20it-0078D7" alt="Get ImgFetch on Microsoft Edge"></a>
 </p>
 
